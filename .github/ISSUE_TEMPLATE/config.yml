@@ -1,7 +1,7 @@
 blank_issues_enabled: false
 contact_links:
   - name: Questions & Discussion
-    url: https://github.com/TMHSDigital/Steam-Cursor-Plugin/discussions
+    url: https://github.com/TMHSDigital/Steam-Developer-Tools/discussions
     about: Ask questions, share ideas, or request new skills in Discussions.
   - name: Steam MCP Server
     url: https://github.com/TMHSDigital/steam-mcp/issues

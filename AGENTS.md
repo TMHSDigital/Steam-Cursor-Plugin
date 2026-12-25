@@ -2,18 +2,18 @@
 
 # AGENTS.md
 
-Guidance for AI coding agents working on the Steam Cursor Plugin repository.
+Guidance for AI coding agents working on the Steam Developer Tools repository.
 
 ## Repository overview
 
 A Cursor IDE plugin for Steam and Steamworks integration. 30 skills and 9 rules covering store data, achievements, Workshop, multiplayer, cloud saves, and game development workflows. 26 MCP tools via companion server.
 
-**Docs site:** https://tmhsdigital.github.io/Steam-Cursor-Plugin/
+**Docs site:** https://tmhsdigital.github.io/Steam-Developer-Tools/
 
 ## Repository structure
 
 ```
-Steam-Cursor-Plugin/
+Steam-Developer-Tools/
   .cursor-plugin/plugin.json   # Plugin manifest (name, version, description)
   skills/                      # 30 skill directories, each with SKILL.md
   rules/                       # 9 rule files (.mdc)

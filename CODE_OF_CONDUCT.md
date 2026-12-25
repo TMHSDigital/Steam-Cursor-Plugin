@@ -57,7 +57,7 @@ an individual is officially representing the community in public spaces.
 
 Instances of abusive, harassing, or otherwise unacceptable behavior may be
 reported to the project maintainers via a
-[private security advisory](https://github.com/TMHSDigital/Steam-Cursor-Plugin/security/advisories/new)
+[private security advisory](https://github.com/TMHSDigital/Steam-Developer-Tools/security/advisories/new)
 on GitHub. Do not use public issues for Code of Conduct reports.
 
 All complaints will be reviewed and investigated promptly and fairly.

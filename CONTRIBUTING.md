@@ -7,7 +7,7 @@ Thanks for your interest in contributing to this Cursor plugin.
 1. Fork the repository
 2. Clone your fork:
    ```bash
-   git clone https://github.com/YOUR_USERNAME/Steam-Cursor-Plugin.git
+   git clone https://github.com/YOUR_USERNAME/Steam-Developer-Tools.git
    ```
 3. Create a feature branch:
    ```bash
@@ -24,12 +24,12 @@ To test the plugin locally, symlink or copy the repo to your Cursor plugins dire
 
 On Windows:
 ```powershell
-New-Item -ItemType SymbolicLink -Path "$env:USERPROFILE\.cursor\plugins\local\steam-cursor-plugin" -Target (Resolve-Path .\Steam-Cursor-Plugin)
+New-Item -ItemType SymbolicLink -Path "$env:USERPROFILE\.cursor\plugins\local\steam-cursor-plugin" -Target (Resolve-Path .\Steam-Developer-Tools)
 ```
 
 On macOS/Linux:
 ```bash
-ln -s "$(pwd)/Steam-Cursor-Plugin" ~/.cursor/plugins/local/steam-cursor-plugin
+ln -s "$(pwd)/Steam-Developer-Tools" ~/.cursor/plugins/local/steam-cursor-plugin
 ```
 
 Cursor will pick up changes to skills and rules without restarting.

@@ -1,4 +1,4 @@
-"""Shared fixtures for Steam Cursor Plugin test suite."""
+"""Shared fixtures for Steam Developer Tools test suite."""
 
 import json
 import re

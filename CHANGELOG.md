@@ -7,45 +7,45 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [1.3.8] - 2026-12-21
 
-See [release notes](https://github.com/TMHSDigital/Steam-Cursor-Plugin/releases/tag/v1.3.8) for details.
+See [release notes](https://github.com/TMHSDigital/Steam-Developer-Tools/releases/tag/v1.3.8) for details.
 
 ## [1.3.7] - 2026-08-20
 
-See [release notes](https://github.com/TMHSDigital/Steam-Cursor-Plugin/releases/tag/v1.3.7) for details.
+See [release notes](https://github.com/TMHSDigital/Steam-Developer-Tools/releases/tag/v1.3.7) for details.
 
 ## [1.3.6] - 2026-05-24
 
-See [release notes](https://github.com/TMHSDigital/Steam-Cursor-Plugin/releases/tag/v1.3.6) for details.
+See [release notes](https://github.com/TMHSDigital/Steam-Developer-Tools/releases/tag/v1.3.6) for details.
 
 ## [1.3.5] - 2026-05-24
 
-See [release notes](https://github.com/TMHSDigital/Steam-Cursor-Plugin/releases/tag/v1.3.5) for details.
+See [release notes](https://github.com/TMHSDigital/Steam-Developer-Tools/releases/tag/v1.3.5) for details.
 
 ## [1.3.4] - 2026-05-24
 
-See [release notes](https://github.com/TMHSDigital/Steam-Cursor-Plugin/releases/tag/v1.3.4) for details.
+See [release notes](https://github.com/TMHSDigital/Steam-Developer-Tools/releases/tag/v1.3.4) for details.
 
 ## [1.3.3] - 2026-04-26
 
-See [release notes](https://github.com/TMHSDigital/Steam-Cursor-Plugin/releases/tag/v1.3.3) for details.
+See [release notes](https://github.com/TMHSDigital/Steam-Developer-Tools/releases/tag/v1.3.3) for details.
 
 ## [1.3.2] - 2026-04-25
 
-See [release notes](https://github.com/TMHSDigital/Steam-Cursor-Plugin/releases/tag/v1.3.2) for details.
+See [release notes](https://github.com/TMHSDigital/Steam-Developer-Tools/releases/tag/v1.3.2) for details.
 
 ## [1.3.1] - 2026-04-25
 
-See [release notes](https://github.com/TMHSDigital/Steam-Cursor-Plugin/releases/tag/v1.3.1) for details.
+See [release notes](https://github.com/TMHSDigital/Steam-Developer-Tools/releases/tag/v1.3.1) for details.
 
 ## [1.3.0] - 2026-04-25
 
-See [release notes](https://github.com/TMHSDigital/Steam-Cursor-Plugin/releases/tag/v1.3.0) for details.
+See [release notes](https://github.com/TMHSDigital/Steam-Developer-Tools/releases/tag/v1.3.0) for details.
 
 ## [Versions 1.0.1 through 1.2.x] - prior to 2026-04-25
 
 Multiple releases shipped between v1.0.0 and v1.3.0 without CHANGELOG
 entries due to release-doc-sync automation not yet existing. See
-[GitHub releases](https://github.com/TMHSDigital/Steam-Cursor-Plugin/releases)
+[GitHub releases](https://github.com/TMHSDigital/Steam-Developer-Tools/releases)
 for the complete release history.
 
 Going forward, release-doc-sync@v1.0 from
@@ -246,13 +246,13 @@ automatically maintains this file on each auto-release.
 - **steam-deck-compat** rule: flags common Steam Deck compatibility issues (hardcoded resolutions, mouse-only input, anti-cheat, Windows-only paths, missing controller support)
 - Plugin manifest, README, CONTRIBUTING guide, and license
 
-[1.0.0]: https://github.com/TMHSDigital/Steam-Cursor-Plugin/releases/tag/v1.0.0
-[0.9.0]: https://github.com/TMHSDigital/Steam-Cursor-Plugin/releases/tag/v0.9.0
-[0.8.0]: https://github.com/TMHSDigital/Steam-Cursor-Plugin/releases/tag/v0.8.0
-[0.7.0]: https://github.com/TMHSDigital/Steam-Cursor-Plugin/releases/tag/v0.7.0
-[0.6.0]: https://github.com/TMHSDigital/Steam-Cursor-Plugin/releases/tag/v0.6.0
-[0.5.0]: https://github.com/TMHSDigital/Steam-Cursor-Plugin/releases/tag/v0.5.0
-[0.4.0]: https://github.com/TMHSDigital/Steam-Cursor-Plugin/releases/tag/v0.4.0
-[0.3.0]: https://github.com/TMHSDigital/Steam-Cursor-Plugin/releases/tag/v0.3.0
-[0.2.0]: https://github.com/TMHSDigital/Steam-Cursor-Plugin/releases/tag/v0.2.0
-[0.1.0]: https://github.com/TMHSDigital/Steam-Cursor-Plugin/releases/tag/v0.1.0
+[1.0.0]: https://github.com/TMHSDigital/Steam-Developer-Tools/releases/tag/v1.0.0
+[0.9.0]: https://github.com/TMHSDigital/Steam-Developer-Tools/releases/tag/v0.9.0
+[0.8.0]: https://github.com/TMHSDigital/Steam-Developer-Tools/releases/tag/v0.8.0
+[0.7.0]: https://github.com/TMHSDigital/Steam-Developer-Tools/releases/tag/v0.7.0
+[0.6.0]: https://github.com/TMHSDigital/Steam-Developer-Tools/releases/tag/v0.6.0
+[0.5.0]: https://github.com/TMHSDigital/Steam-Developer-Tools/releases/tag/v0.5.0
+[0.4.0]: https://github.com/TMHSDigital/Steam-Developer-Tools/releases/tag/v0.4.0
+[0.3.0]: https://github.com/TMHSDigital/Steam-Developer-Tools/releases/tag/v0.3.0
+[0.2.0]: https://github.com/TMHSDigital/Steam-Developer-Tools/releases/tag/v0.2.0
+[0.1.0]: https://github.com/TMHSDigital/Steam-Developer-Tools/releases/tag/v0.1.0

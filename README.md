@@ -9,21 +9,21 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/TMHSDigital/Steam-Cursor-Plugin/releases/latest"><img src="https://img.shields.io/github/v/release/TMHSDigital/Steam-Cursor-Plugin?style=flat-square&color=1b2838&label=release" alt="Release"></a>
+  <a href="https://github.com/TMHSDigital/Steam-Developer-Tools/releases/latest"><img src="https://img.shields.io/github/v/release/TMHSDigital/Steam-Developer-Tools?style=flat-square&color=1b2838&label=release" alt="Release"></a>
   <a href="https://www.npmjs.com/package/@tmhs/steam-mcp"><img src="https://img.shields.io/npm/v/@tmhs/steam-mcp?style=flat-square&color=66c0f4&label=npm" alt="npm version"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-CC--BY--NC--ND--4.0-2a475e?style=flat-square" alt="License: CC BY-NC-ND 4.0"></a>
-  <a href="https://tmhsdigital.github.io/Steam-Cursor-Plugin/"><img src="https://img.shields.io/badge/docs-website-66c0f4?style=flat-square" alt="Docs"></a>
+  <a href="https://tmhsdigital.github.io/Steam-Developer-Tools/"><img src="https://img.shields.io/badge/docs-website-66c0f4?style=flat-square" alt="Docs"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/TMHSDigital/Steam-Cursor-Plugin/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/TMHSDigital/Steam-Cursor-Plugin/ci.yml?branch=main&style=flat-square&label=CI" alt="CI"></a>
-  <a href="https://github.com/TMHSDigital/Steam-Cursor-Plugin/actions/workflows/validate.yml"><img src="https://img.shields.io/github/actions/workflow/status/TMHSDigital/Steam-Cursor-Plugin/validate.yml?branch=main&style=flat-square&label=validate" alt="Validate"></a>
-  <a href="https://github.com/TMHSDigital/Steam-Cursor-Plugin/actions/workflows/codeql.yml"><img src="https://img.shields.io/github/actions/workflow/status/TMHSDigital/Steam-Cursor-Plugin/codeql.yml?branch=main&style=flat-square&label=CodeQL" alt="CodeQL"></a>
+  <a href="https://github.com/TMHSDigital/Steam-Developer-Tools/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/TMHSDigital/Steam-Developer-Tools/ci.yml?branch=main&style=flat-square&label=CI" alt="CI"></a>
+  <a href="https://github.com/TMHSDigital/Steam-Developer-Tools/actions/workflows/validate.yml"><img src="https://img.shields.io/github/actions/workflow/status/TMHSDigital/Steam-Developer-Tools/validate.yml?branch=main&style=flat-square&label=validate" alt="Validate"></a>
+  <a href="https://github.com/TMHSDigital/Steam-Developer-Tools/actions/workflows/codeql.yml"><img src="https://img.shields.io/github/actions/workflow/status/TMHSDigital/Steam-Developer-Tools/codeql.yml?branch=main&style=flat-square&label=CodeQL" alt="CodeQL"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/TMHSDigital/Steam-Cursor-Plugin/stargazers"><img src="https://img.shields.io/github/stars/TMHSDigital/Steam-Cursor-Plugin?style=flat-square&color=2a475e" alt="Stars"></a>
-  <a href="https://github.com/TMHSDigital/Steam-Cursor-Plugin/issues"><img src="https://img.shields.io/github/issues/TMHSDigital/Steam-Cursor-Plugin?style=flat-square&color=2a475e" alt="Issues"></a>
+  <a href="https://github.com/TMHSDigital/Steam-Developer-Tools/stargazers"><img src="https://img.shields.io/github/stars/TMHSDigital/Steam-Developer-Tools?style=flat-square&color=2a475e" alt="Stars"></a>
+  <a href="https://github.com/TMHSDigital/Steam-Developer-Tools/issues"><img src="https://img.shields.io/github/issues/TMHSDigital/Steam-Developer-Tools?style=flat-square&color=2a475e" alt="Issues"></a>
   <a href="https://www.npmjs.com/package/@tmhs/steam-mcp"><img src="https://img.shields.io/npm/dw/@tmhs/steam-mcp?style=flat-square&color=2a475e&label=downloads" alt="npm downloads"></a>
 </p>
 
@@ -259,14 +259,14 @@ The **Workshop Helper** skill provides end-to-end guidance for mod creators: upl
 Clone the repo and symlink it to your local plugins directory:
 
 ```bash
-git clone https://github.com/TMHSDigital/Steam-Cursor-Plugin.git
+git clone https://github.com/TMHSDigital/Steam-Developer-Tools.git
 ```
 
 <details>
 <summary><strong>Windows (PowerShell as Admin)</strong></summary>
 
 ```powershell
-New-Item -ItemType SymbolicLink -Path "$env:USERPROFILE\.cursor\plugins\local\steam-cursor-plugin" -Target (Resolve-Path .\Steam-Cursor-Plugin)
+New-Item -ItemType SymbolicLink -Path "$env:USERPROFILE\.cursor\plugins\local\steam-cursor-plugin" -Target (Resolve-Path .\Steam-Developer-Tools)
 ```
 
 </details>
@@ -275,7 +275,7 @@ New-Item -ItemType SymbolicLink -Path "$env:USERPROFILE\.cursor\plugins\local\st
 <summary><strong>macOS / Linux</strong></summary>
 
 ```bash
-ln -s "$(pwd)/Steam-Cursor-Plugin" ~/.cursor/plugins/local/steam-cursor-plugin
+ln -s "$(pwd)/Steam-Developer-Tools" ~/.cursor/plugins/local/steam-cursor-plugin
 ```
 
 </details>

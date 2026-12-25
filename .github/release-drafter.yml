@@ -5,7 +5,7 @@ template: |
 
   $CHANGES
 
-  **Full Changelog**: https://github.com/TMHSDigital/Steam-Cursor-Plugin/compare/$PREVIOUS_TAG...v$RESOLVED_VERSION
+  **Full Changelog**: https://github.com/TMHSDigital/Steam-Developer-Tools/compare/$PREVIOUS_TAG...v$RESOLVED_VERSION
 
 categories:
   - title: New Skills

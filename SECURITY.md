@@ -4,7 +4,7 @@
 
 If you discover a security issue in this plugin (e.g., a rule that fails to catch a secret pattern, or a skill that could leak credentials), please report it responsibly.
 
-**Email:** Open a [private security advisory](https://github.com/TMHSDigital/Steam-Cursor-Plugin/security/advisories/new) on GitHub.
+**Email:** Open a [private security advisory](https://github.com/TMHSDigital/Steam-Developer-Tools/security/advisories/new) on GitHub.
 
 Please include:
 
